@@ -6,13 +6,38 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&width=600&lines=HTML+%2B+CSS+%2B+JavaScript;Python+%2B+Lua;C%2B%2B+%2B+Rust" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=000000&center=true&vCenter=true&width=600&lines=HTML+%2B+CSS+%2B+JavaScript;Python+%2B+Lua;C%2B%2B+%2B+Rust" alt="HTML, CSS, JavaScript, Python, Lua, C++, Rust" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&width=600&lines=HTML+%2B+CSS+%2B+JavaScript;Python+%2B+Lua;C%2B%2B+%2B+Rust;%C4%8Ce%C5%A1tina+is+out!" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=000000&center=true&vCenter=true&width=600&lines=HTML+%2B+CSS+%2B+JavaScript;Python+%2B+Lua;C%2B%2B+%2B+Rust;%C4%8Ce%C5%A1tina+is+out!" alt="HTML, CSS, JavaScript, Python, Lua, C++, Rust. Čeština is out!" />
 </picture>
 
 **7 languages. From the web to scripting to systems programming.**
 
 </div>
+
+## Čeština is out!
+
+<div align="center">
+
+<a href="https://github.com/JustSlixCZ/Cestina">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JustSlixCZ/Cestina/main/logo/logo-napis-tmave-pozadi.svg" />
+    <img src="https://raw.githubusercontent.com/JustSlixCZ/Cestina/main/logo/logo-napis.svg" width="380" alt="Čeština" />
+  </picture>
+</a>
+
+**My own programming language, with Czech keywords.**
+
+</div>
+
+```
+opakuj 3 krát
+    vypiš "Ahoj, světe!"
+konec
+```
+
+It makes games and real `.exe` files, and its compiler is written in Čeština itself. This is an early release, so expect some bugs.
+
+**[Try Čeština](https://github.com/JustSlixCZ/Cestina)**
 
 ## What I work with
 
@@ -130,7 +155,9 @@
 
 ## Projects
 
-You can find them in the **Repositories** tab at the top of my profile. If something catches your eye, leave a star or open an issue.
+- **[Čeština](https://github.com/JustSlixCZ/Cestina)**: a programming language with Czech keywords.
+
+You can find the rest in the **Repositories** tab at the top of my profile. If something catches your eye, leave a star or open an issue.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=ffffff&height=100&section=footer" />
